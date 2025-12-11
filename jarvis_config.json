@@ -1,0 +1,26 @@
+{
+  "version": "2.0",
+  "assistant": {
+    "call_name": "jarvis",
+    "speak_mode": true,
+    "listen_mode": true,
+    "voice_rate": 180,
+    "voice_volume": 0.8
+  },
+  "user": {
+    "name": "User"
+  },
+  "ai": {
+    "model": "deepseek/deepseek-chat",
+    "temperature": 0.7,
+    "max_tokens": 2000
+  },
+  "arduino": {
+    "enabled": false,
+    "port": "COM3",
+    "baud_rate": 9600
+  },
+  "api": {
+    "key": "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"
+  }
+}
